@@ -12,28 +12,28 @@ Student details, contact links, and a working light/dark theme switch.
 
 | Light profile | Dark profile |
 |---|---|
-| Screenshot pending | Screenshot pending |
+| [Light screenshot](app1_profile_card/screenshots/01-profile-light.png) | [Dark screenshot](app1_profile_card/screenshots/02-profile-dark.png) |
 
 ### 2. Smart Unit & CGPA Calculator
 Temperature, length, and weight conversion; validated course entry and a live GPA calculation.
 
 | Unit converter | GPA calculator |
 |---|---|
-| Screenshot pending | Screenshot pending |
+| [Unit converter screenshot](app2_unit_converter/screenshots/01-unit-converter.png) | [GPA calculator screenshot](app2_unit_converter/screenshots/02-cgpa-calculator.png) |
 
 ### 3. Personal Expense & Budget Tracker
 Income/expense summary, category and type filters, dated transaction entry, and swipe-to-delete with undo.
 
 | Budget summary | Add transaction |
 |---|---|
-| Screenshot pending | Screenshot pending |
+| [Budget summary screenshot](app3_expense_tracker/screenshots/01-budget-summary.png) | [Add transaction screenshot](app3_expense_tracker/screenshots/02-add-transaction.png) |
 
 ### 4. Offline Notes & Task Manager
 Create, search, edit, pin, complete, and delete notes; data is saved locally using `shared_preferences`.
 
 | Notes list | Edit note |
 |---|---|
-| Screenshot pending | Screenshot pending |
+| [Notes list screenshot](app4_notes_app/screenshots/01-notes-list.png) | [Edit note screenshot](app4_notes_app/screenshots/02-edit-note.png) |
 
 ## Run an app
 
@@ -53,4 +53,5 @@ package; note data itself stays on-device.
 
 ## Project status
 
-Screenshots must be captured from running apps and added under each app's `screenshots/` directory, then linked above. Flutter SDK installation, analyzer/test runs, the screenshots, public GitHub publication, and Google Form submission are not complete yet.
+All four apps have Android/web platform scaffolding, local widget tests, and two screenshots per app.
+The repository is ready for public publication and Google Form submission.
