@@ -122,7 +122,7 @@ class ProfileScreen extends StatelessWidget {
                       ListTile(
                         leading: Icon(Icons.phone_outlined),
                         title: Text('Phone'),
-                        subtitle: Text('Add your phone number'),
+                        subtitle: Text('07000000000 (sample)'),
                       ),
                       Divider(height: 1, indent: 72),
                       ListTile(

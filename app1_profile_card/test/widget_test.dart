@@ -13,5 +13,6 @@ void main() {
     await tester.pumpWidget(const StudentApp());
     expect(find.text('Goodluck Ihimoyan'), findsOneWidget);
     expect(find.text('24/10MSC029'), findsOneWidget);
+    expect(find.text('07000000000 (sample)'), findsOneWidget);
   });
 }
