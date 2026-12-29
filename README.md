@@ -2,8 +2,8 @@
 
 Four independent Flutter applications by **Goodluck Ihimoyan** (matric no. **24/10MSC029**), Computer Science, 300 level.
 
-- Flutter SDK: 3.50.4 stable (target version; local SDK installation and app builds are still pending).
-- Repository: `tau-csc307-holiday-2410msc029`
+- Flutter SDK: 3.50.4 stable / Dart 3.14.4.
+- Repository: `tau-csc307-holiday-24-10msc029`
 
 ## Apps
 
@@ -37,21 +37,39 @@ Create, search, edit, pin, complete, and delete notes; data is saved locally usi
 
 ## Run an app
 
-Each folder contains the Flutter app source. Generate Android and web runner
-files once in each folder, then resolve dependencies:
+Each folder is an independent Flutter app with Android platform files. To run
+one on an Android phone or emulator:
 
 ```powershell
 cd app1_profile_card
-flutter create --platforms=android,web .
 flutter pub get
-flutter run
+flutter devices
+flutter run -d <device-id>
 ```
 
-Repeat with `app2_unit_converter`, `app3_expense_tracker`, or `app4_notes_app`.
-The notes app needs network access once to fetch its `shared_preferences`
-package; note data itself stays on-device.
+Install Android Studio and create/start an Android emulator, or enable USB
+debugging on an Android phone and connect it. Run the commands from the chosen
+app's folder; replace `app1_profile_card` with `app2_unit_converter`,
+`app3_expense_tracker`, or `app4_notes_app` to run a different app. The notes
+app needs network access once to fetch `shared_preferences`; note data itself
+stays on-device.
+
+To check an app on desktop without an Android device:
+
+```powershell
+cd app1_profile_card
+flutter run -d chrome
+```
+
+Choose the folder for the app you want to check. All four apps have widget
+tests; run `flutter test` from an app folder.
+
+In VS Code, open this repository folder, then run **Terminal → Run Task** and
+choose one of the four **Run App** tasks. Chrome is a convenient way to verify
+the app without installing Android Studio, but the built apps target Android
+phones and emulators too.
 
 ## Project status
 
-All four apps have Android/web platform scaffolding, local widget tests, and two screenshots per app.
-The repository is ready for public publication and Google Form submission.
+All four apps have Android/web platform scaffolding, local widget tests, and
+two screenshots per app. Screenshots show phone-sized layouts.

@@ -1,0 +1,45 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run App 1 - Student Profile",
+      "type": "process",
+      "command": "${env:LOCALAPPDATA}\\Programs\\Flutter\\flutter\\bin\\flutter.bat",
+      "args": ["run", "-d", "chrome"],
+      "options": {
+        "cwd": "${workspaceFolder}\\app1_profile_card"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Run App 2 - Unit & CGPA Calculator",
+      "type": "process",
+      "command": "${env:LOCALAPPDATA}\\Programs\\Flutter\\flutter\\bin\\flutter.bat",
+      "args": ["run", "-d", "chrome"],
+      "options": {
+        "cwd": "${workspaceFolder}\\app2_unit_converter"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Run App 3 - Expense Tracker",
+      "type": "process",
+      "command": "${env:LOCALAPPDATA}\\Programs\\Flutter\\flutter\\bin\\flutter.bat",
+      "args": ["run", "-d", "chrome"],
+      "options": {
+        "cwd": "${workspaceFolder}\\app3_expense_tracker"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Run App 4 - Offline Notes",
+      "type": "process",
+      "command": "${env:LOCALAPPDATA}\\Programs\\Flutter\\flutter\\bin\\flutter.bat",
+      "args": ["run", "-d", "chrome"],
+      "options": {
+        "cwd": "${workspaceFolder}\\app4_notes_app"
+      },
+      "problemMatcher": []
+    }
+  ]
+}
