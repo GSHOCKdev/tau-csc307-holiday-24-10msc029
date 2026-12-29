@@ -69,7 +69,25 @@ choose one of the four **Run App** tasks. Chrome is a convenient way to verify
 the app without installing Android Studio, but the built apps target Android
 phones and emulators too.
 
+## Edit the source locally
+
+Open the repository folder in VS Code and use Explorer to open the app you want
+to change. Each app's screen and logic are in its `lib/main.dart`; its widget
+tests are in `test/widget_test.dart`. Save your changes, then open a terminal in
+that app's folder and run:
+
+```powershell
+flutter test
+flutter run -d chrome
+```
+
+Replace the app folder with `app1_profile_card`, `app2_unit_converter`,
+`app3_expense_tracker`, or `app4_notes_app`. Review your edits with `git diff`
+before committing or pushing them.
+
 ## Project status
 
 All four apps have Android/web platform scaffolding, local widget tests, and
-two screenshots per app. Screenshots show phone-sized layouts.
+two screenshots per app. Screenshots show phone-sized layouts. App 2's widget
+tests cover a live conversion, invalid credit-unit input, weighted GPA, and
+course removal.
